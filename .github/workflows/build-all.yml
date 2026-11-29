@@ -16,8 +16,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  silverblue-main:
-    name: Build silverblue main
+  sericea-main:
+    name: Build sericea main
     permissions:
       contents: read # Needed to pull the repo for the build
       actions: read # Needed to read actions and actions logs for provenance generation
@@ -25,7 +25,7 @@ jobs:
       id-token: write # Needed for token generation for signing
     uses: $/.github/workflows/build-one-recipe.yml
     with:
-      recipe: general/recipe-silverblue-main.yml
+      recipe: general/recipe-sericea-main.yml
       rechunk: true
     secrets:
       SIGNING_SECRET: ${{ secrets.SIGNING_SECRET }}
